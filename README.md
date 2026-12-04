@@ -34,7 +34,7 @@ Built as a fresher project to demonstrate real-world CRUD, authentication, and a
 
 ### 1. Clone the project
 ```bash
-git clone <your-repo-link>
+git clone git clone https://github.com/aditijain092/Eventora.git
 cd eventora
 ```
 ### Backend Setup
