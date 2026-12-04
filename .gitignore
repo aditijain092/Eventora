@@ -1,0 +1,25 @@
+# Secret files 
+.env
+.env.local
+.env.*.local
+
+# Node modules 
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build folder 
+client/dist/
+client/build/
+server/dist/
+
+# VS Code 
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
