@@ -47,13 +47,6 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: node-app
-      
-      - name: Login to Azure
-        uses: azure/login@v2
-        with:
-          client-id: ${{ secrets.AZUREAPPSERVICE_CLIENTID_33C3A2BAFEF448279CCE2C761A04E892 }}
-          tenant-id: ${{ secrets.AZUREAPPSERVICE_TENANTID_606A80FCD5764EDAB2E7596F9FDF338F }}
-          subscription-id: ${{ secrets.AZUREAPPSERVICE_SUBSCRIPTIONID_A0E46D2C723940D9914C6C4B5565DA1F }}
 
       - name: 'Deploy to Azure Web App'
         id: deploy-to-webapp
@@ -61,5 +54,6 @@ jobs:
         with:
           app-name: 'Eventora-backend'
           slot-name: 'Production'
+          publish-profile: ${{secrets.AZUREAPPSERVICE_PUBLISHPROFILE}}
           package: .
           
