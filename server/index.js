@@ -22,8 +22,8 @@ mongoose.connect(process.env.MONGODB_URI)
 .then(()=>{
     console.log(`Connected to MongoDB`);
 })
-.catch(()=>{
-    console.log('Error connecting to MongoDB', error);
+.catch((err)=>{
+    console.log('Error connecting to MongoDB', err);
 });
 
 const PORT = process.env.PORT || 5000;
